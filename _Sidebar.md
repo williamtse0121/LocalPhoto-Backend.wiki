@@ -1,1 +1,1 @@
-some menu
+some menu [home](home)
