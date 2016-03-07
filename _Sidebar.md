@@ -1,1 +1,1 @@
-some menu [home](home)
+some menu [home](home) [meme](meme)
